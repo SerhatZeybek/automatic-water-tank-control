@@ -1,0 +1,22 @@
+# CODESYS V3.5: user settings, caches and generated files
+*.opt
+*.precompilecache
+*.compileinfo
+*.bootinfo
+*.bootinfo_guids
+*.app
+*.crc
+*.~u
+
+# Backups and autosave copies
+*.backup
+*.bak
+*.autosave
+
+# Project archives contain CODESYS libraries and user settings
+*.projectarchive
+
+# Operating system files
+Thumbs.db
+Desktop.ini
+.DS_Store
